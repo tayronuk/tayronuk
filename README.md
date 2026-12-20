@@ -14,6 +14,7 @@ I mostly use C#, Python, PHP (Laravel), TypeScript and MySQL.
 | [Menu53](https://github.com/tayronuk/menu53) | Food ordering site for several restaurants | PHP, Laravel |
 | [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Booking site and admin panel for a barbershop | C#, ASP.NET Core, SQL Server |
 | [SpotiSort](https://github.com/tayronuk/spotisort) | Sorts Spotify playlists and saves the order | TypeScript, Next.js |
+| [Itiraf](https://github.com/tayronuk/itiraf-app) | Anonymous confession app, posts disappear after 24 hours | TypeScript, React Native, Supabase |
 | [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of product photos | Python |
 | [File Sorter](https://github.com/tayronuk/tayronuk-File-Sorter) | Sorts the files in a folder by type | Python |
 
