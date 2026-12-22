@@ -13,13 +13,13 @@ status    open to interesting problems
 ```
 
 <p align="center">
-![C#](https://img.shields.io/badge/C%23-0b0b0d?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=10b981)
-![PHP](https://img.shields.io/badge/PHP-0b0b0d?style=for-the-badge&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-0b0b0d?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-0b0b0d?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0b0b0d?style=for-the-badge&logo=mysql&logoColor=white)
+<img src="https://img.shields.io/badge/C%23-0b0b0d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+<img src="https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=10b981" alt="Python">
+<img src="https://img.shields.io/badge/PHP-0b0b0d?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Next.js-0b0b0d?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Laravel-0b0b0d?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/MySQL-0b0b0d?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
 ## selected work
