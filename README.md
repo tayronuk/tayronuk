@@ -1,30 +1,21 @@
-[![Header](https://raw.githubusercontent.com/tayronuk/tayronuk/refs/heads/main/tayronuk_header.png)](https://www.youtube.com/@tayronuk)
+[![tayronuk](https://raw.githubusercontent.com/tayronuk/tayronuk/refs/heads/main/tayronuk_header.png)](https://tayronuk.com)
 
-# Hi, I'm tayronuk
+I build web apps, desktop tools and small automations. I also make music.
 
-I study Computer Programming at Recep Tayyip Erdoğan University (RTEÜ) in Turkey. I make desktop apps, websites and small scripts.
+`C#` `Python` `PHP` `TypeScript` `Next.js` `MySQL`
 
-I mostly use C#, Python, PHP (Laravel), TypeScript and MySQL.
+## Selected work
 
-## Projects
-
-| Project | What it is | Made with |
+| Project | What it is | Stack |
 |---|---|---|
-| [TURSA](https://github.com/tayronuk/TURSA) | Desktop app for running a go-kart track | C#, WinForms, MySQL |
-| [Menu53](https://github.com/tayronuk/menu53) | Food ordering site for several restaurants | PHP, Laravel |
-| [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Booking site and admin panel for a barbershop | C#, ASP.NET Core, SQL Server |
-| [SpotiSort](https://github.com/tayronuk/spotisort) | Sorts Spotify playlists and saves the order | TypeScript, Next.js |
-| [Itiraf](https://github.com/tayronuk/itiraf-app) | Anonymous confession app, posts disappear after 24 hours | TypeScript, React Native, Supabase |
-| [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of product photos | Python |
-| [File Sorter](https://github.com/tayronuk/tayronuk-File-Sorter) | Sorts the files in a folder by type | Python |
+| [Menu53](https://github.com/tayronuk/menu53) | Food ordering and delivery for several restaurants | Laravel |
+| [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Barbershop booking with admin panel and loyalty points | ASP.NET Core |
+| [Itiraf](https://github.com/tayronuk/itiraf-app) | Anonymous posts that disappear after 24 hours | React Native, Supabase |
+| [SpotiSort](https://github.com/tayronuk/spotisort) | Sorts Spotify playlists and saves the order | Next.js |
+| [Dijital Mağaza](https://github.com/tayronuk/dijital-magaza) | Digital product store with server-side payment checks | PHP, Stripe test mode |
+| [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app | C#, MySQL |
+| [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of photos | Python |
 
-## Contact
+## Elsewhere
 
-- Email: tayronuk@hotmail.com
-- YouTube: [@tayronuk](https://www.youtube.com/@tayronuk)
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tayronuk&show_icons=true&locale=en&layout=compact" alt="tayronuk" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tayronuk&show_icons=true&locale=en" alt="tayronuk" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tayronuk&" alt="tayronuk" /></p>
+[tayronuk.com](https://tayronuk.com) · [YouTube](https://www.youtube.com/@tayronuk) · [SoundCloud](https://soundcloud.com/tayronuk) · [Instagram](https://www.instagram.com/tayronuk/)
