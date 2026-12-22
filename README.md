@@ -1,10 +1,28 @@
-[![tayronuk](https://raw.githubusercontent.com/tayronuk/tayronuk/refs/heads/main/tayronuk_header.png)](https://tayronuk.com)
+<p align="center">
+  <a href="https://tayronuk.com"><img src="./banner.svg" alt="tayronuk" width="100%"></a>
+</p>
 
-I build web apps, desktop tools and small automations. I also make music.
+<p align="center"><i>less talk. it runs.</i></p>
 
-`C#` `Python` `PHP` `TypeScript` `Next.js` `MySQL`
+I build web apps, desktop tools and automations: booking systems, delivery platforms, storefronts, and the small programs that quietly remove boring work.
 
-## Selected work
+```text
+focus     web · desktop · automation
+building  things that keep working when nobody is watching
+status    open to interesting problems
+```
+
+<p align="center">
+![C#](https://img.shields.io/badge/C%23-0b0b0d?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=10b981)
+![PHP](https://img.shields.io/badge/PHP-0b0b0d?style=for-the-badge&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0b0b0d?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-0b0b0d?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-0b0b0d?style=for-the-badge&logo=mysql&logoColor=white)
+</p>
+
+## selected work
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -16,6 +34,8 @@ I build web apps, desktop tools and small automations. I also make music.
 | [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app | C#, MySQL |
 | [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of photos | Python |
 
-## Elsewhere
+<sub>If something here is useful to you, a star helps.</sub>
 
-[tayronuk.com](https://tayronuk.com) · [YouTube](https://www.youtube.com/@tayronuk) · [SoundCloud](https://soundcloud.com/tayronuk) · [Instagram](https://www.instagram.com/tayronuk/)
+## elsewhere
+
+[tayronuk.com](https://tayronuk.com) · [YouTube](https://www.youtube.com/@tayronuk) · [Instagram](https://www.instagram.com/tayronuk/)
