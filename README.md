@@ -2,16 +2,6 @@
   <a href="https://tayronuk.com"><img src="./banner.svg" alt="tayronuk" width="100%"></a>
 </p>
 
-<p align="center"><i>less talk. it runs.</i></p>
-
-I build web apps, desktop tools and automations: booking systems, delivery platforms, storefronts, and the small programs that quietly remove boring work.
-
-```text
-focus     web · desktop · automation
-building  things that keep working when nobody is watching
-status    open to interesting problems
-```
-
 <p align="center">
 <img src="https://img.shields.io/badge/C%23-0b0b0d?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
 <img src="https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=10b981" alt="Python">
@@ -33,8 +23,6 @@ status    open to interesting problems
 | [Dijital Mağaza](https://github.com/tayronuk/dijital-magaza) | Digital product store with server-side payment checks | PHP, Stripe test mode |
 | [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app | C#, MySQL |
 | [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of photos | Python |
-
-<sub>If something here is useful to you, a star helps.</sub>
 
 ## elsewhere
 
