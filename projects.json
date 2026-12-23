@@ -11,5 +11,8 @@
     "batch-image-watermark",
     "password-generator-gui"
   ],
-  "hide": ["menu53", "tayronuk"]
+  "hide": ["menu53", "tayronuk"],
+  "images": {
+    "karting-management-system": "docs/dashboard.png"
+  }
 }
