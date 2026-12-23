@@ -25,7 +25,7 @@
   "description": "Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript)",
   "language": "TypeScript",
   "stargazers_count": 0,
-  "size": 337,
+  "size": 338,
   "fork": false,
   "archived": false
  },
@@ -35,7 +35,7 @@
   "description": "Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework)",
   "language": "PHP",
   "stargazers_count": 0,
-  "size": 51,
+  "size": 230,
   "fork": false,
   "archived": false
  },
@@ -55,7 +55,7 @@
   "description": "Watch product pages and get a Discord message when a price drops (Python, CSS selectors)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 0,
+  "size": 81,
   "fork": false,
   "archived": false
  },
@@ -75,7 +75,7 @@
   "description": "Sort a messy Downloads folder into subfolders by file type, with preview and undo (Python, no dependencies)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 8,
+  "size": 120,
   "fork": false,
   "archived": false
  },
@@ -85,7 +85,7 @@
   "description": "Add a text watermark to every image in a folder, offline (Python, Pillow)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 11,
+  "size": 97,
   "fork": false,
   "archived": false
  },
@@ -95,7 +95,7 @@
   "description": "Offline password generator with a small desktop window (Python, Tkinter)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 9,
+  "size": 19,
   "fork": false,
   "archived": false
  }
