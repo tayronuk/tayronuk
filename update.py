@@ -1,7 +1,7 @@
 """Write the project list in README.md and repos.json from the public repos.
 
-The order and the hidden repos come from projects.json. New repos are added
-at the end by themselves.
+Repos with more stars come first. Ties follow the order in projects.json, and
+new repos are added at the end by themselves.
 """
 import json
 import os
@@ -30,7 +30,7 @@ def choose(repos, config):
 
     def rank(repo):
         name = repo["name"].lower()
-        return (order.index(name) if name in order else len(order), -repo["size"])
+        return (-repo["stargazers_count"], order.index(name) if name in order else len(order), -repo["size"])
 
     return sorted(shown, key=rank)
 
@@ -39,7 +39,8 @@ def table(repos):
     lines = ["| Project | What it is | Language |", "|---|---|---|"]
     for r in repos:
         text = (r["description"] or "").replace("|", "\\|")
-        lines.append(f"| [{r['name']}]({r['html_url']}) | {text} | {r['language'] or ''} |")
+        stars = f" ★ {r['stargazers_count']}" if r["stargazers_count"] else ""
+        lines.append(f"| [{r['name']}]({r['html_url']}){stars} | {text} | {r['language'] or ''} |")
     return "\n".join(lines)
 
 

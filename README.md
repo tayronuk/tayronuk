@@ -16,11 +16,11 @@
 <!-- projects -->
 | Project | What it is | Language |
 |---|---|---|
-| [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server) | C# |
-| [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL) | C# |
-| [spotisort](https://github.com/tayronuk/spotisort) | Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript) | TypeScript |
-| [dijital-magaza](https://github.com/tayronuk/dijital-magaza) | Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework) | PHP |
-| [itiraf-app](https://github.com/tayronuk/itiraf-app) | Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase) | TypeScript |
+| [barbershop-booking-system](https://github.com/tayronuk/barbershop-booking-system) | Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server) | C# |
+| [karting-management-system](https://github.com/tayronuk/karting-management-system) | Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL) | C# |
+| [spotify-playlist-sorter](https://github.com/tayronuk/spotify-playlist-sorter) | Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript) | TypeScript |
+| [digital-product-store](https://github.com/tayronuk/digital-product-store) | Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework) | PHP |
+| [anonymous-confession-app](https://github.com/tayronuk/anonymous-confession-app) | Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase) | TypeScript |
 | [price-drop-notifier](https://github.com/tayronuk/price-drop-notifier) | Watch product pages and get a Discord message when a price drops (Python, CSS selectors) | Python |
 | [product-photo-cleaner](https://github.com/tayronuk/product-photo-cleaner) | Remove the background from a whole folder of product photos and put them on white (Python, rembg) | Python |
 | [downloads-file-sorter](https://github.com/tayronuk/downloads-file-sorter) | Sort a messy Downloads folder into subfolders by file type, with preview and undo (Python, no dependencies) | Python |

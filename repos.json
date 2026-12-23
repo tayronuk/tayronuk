@@ -1,7 +1,7 @@
 [
  {
-  "name": "BerberSaaS",
-  "html_url": "https://github.com/tayronuk/BerberSaaS",
+  "name": "barbershop-booking-system",
+  "html_url": "https://github.com/tayronuk/barbershop-booking-system",
   "description": "Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server)",
   "language": "C#",
   "stargazers_count": 0,
@@ -10,8 +10,8 @@
   "archived": false
  },
  {
-  "name": "TURSA",
-  "html_url": "https://github.com/tayronuk/TURSA",
+  "name": "karting-management-system",
+  "html_url": "https://github.com/tayronuk/karting-management-system",
   "description": "Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL)",
   "language": "C#",
   "stargazers_count": 0,
@@ -20,8 +20,8 @@
   "archived": false
  },
  {
-  "name": "spotisort",
-  "html_url": "https://github.com/tayronuk/spotisort",
+  "name": "spotify-playlist-sorter",
+  "html_url": "https://github.com/tayronuk/spotify-playlist-sorter",
   "description": "Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript)",
   "language": "TypeScript",
   "stargazers_count": 0,
@@ -30,8 +30,8 @@
   "archived": false
  },
  {
-  "name": "dijital-magaza",
-  "html_url": "https://github.com/tayronuk/dijital-magaza",
+  "name": "digital-product-store",
+  "html_url": "https://github.com/tayronuk/digital-product-store",
   "description": "Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework)",
   "language": "PHP",
   "stargazers_count": 0,
@@ -40,8 +40,8 @@
   "archived": false
  },
  {
-  "name": "itiraf-app",
-  "html_url": "https://github.com/tayronuk/itiraf-app",
+  "name": "anonymous-confession-app",
+  "html_url": "https://github.com/tayronuk/anonymous-confession-app",
   "description": "Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase)",
   "language": "TypeScript",
   "stargazers_count": 0,
