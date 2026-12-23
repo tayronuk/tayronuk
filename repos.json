@@ -5,7 +5,7 @@
   "description": "Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server)",
   "language": "C#",
   "stargazers_count": 0,
-  "size": 174,
+  "size": 176,
   "fork": false,
   "archived": false
  },
@@ -15,7 +15,7 @@
   "description": "Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL)",
   "language": "C#",
   "stargazers_count": 0,
-  "size": 353,
+  "size": 356,
   "fork": false,
   "archived": false
  },
@@ -25,7 +25,7 @@
   "description": "Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript)",
   "language": "TypeScript",
   "stargazers_count": 0,
-  "size": 338,
+  "size": 341,
   "fork": false,
   "archived": false
  },
@@ -35,7 +35,7 @@
   "description": "Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework)",
   "language": "PHP",
   "stargazers_count": 0,
-  "size": 230,
+  "size": 234,
   "fork": false,
   "archived": false
  },
@@ -45,7 +45,7 @@
   "description": "Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase)",
   "language": "TypeScript",
   "stargazers_count": 0,
-  "size": 789,
+  "size": 792,
   "fork": false,
   "archived": false
  },
@@ -55,7 +55,7 @@
   "description": "Watch product pages and get a Discord message when a price drops (Python, CSS selectors)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 81,
+  "size": 83,
   "fork": false,
   "archived": false
  },
@@ -65,7 +65,7 @@
   "description": "Remove the background from a whole folder of product photos and put them on white (Python, rembg)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 64,
+  "size": 66,
   "fork": false,
   "archived": false
  },
@@ -75,7 +75,7 @@
   "description": "Sort a messy Downloads folder into subfolders by file type, with preview and undo (Python, no dependencies)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 120,
+  "size": 121,
   "fork": false,
   "archived": false
  },
@@ -85,7 +85,7 @@
   "description": "Add a text watermark to every image in a folder, offline (Python, Pillow)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 97,
+  "size": 98,
   "fork": false,
   "archived": false
  },
@@ -95,7 +95,7 @@
   "description": "Offline password generator with a small desktop window (Python, Tkinter)",
   "language": "Python",
   "stargazers_count": 0,
-  "size": 19,
+  "size": 20,
   "fork": false,
   "archived": false
  }
