@@ -1,0 +1,15 @@
+{
+  "order": [
+    "BerberSaaS",
+    "TURSA",
+    "spotisort",
+    "dijital-magaza",
+    "itiraf-app",
+    "price-drop-notifier",
+    "product-photo-cleaner",
+    "downloads-file-sorter",
+    "batch-image-watermark",
+    "password-generator-gui"
+  ],
+  "hide": ["menu53", "tayronuk"]
+}

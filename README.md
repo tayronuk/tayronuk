@@ -8,21 +8,25 @@
 <img src="https://img.shields.io/badge/PHP-0b0b0d?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
 <img src="https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/Next.js-0b0b0d?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Laravel-0b0b0d?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
 <img src="https://img.shields.io/badge/MySQL-0b0b0d?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 </p>
 
 ## selected work
 
-| Project | What it is | Stack |
+<!-- projects -->
+| Project | What it is | Language |
 |---|---|---|
-| [Menu53](https://github.com/tayronuk/menu53) | Food ordering and delivery for several restaurants | Laravel |
-| [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Barbershop booking with admin panel and loyalty points | ASP.NET Core |
-| [Itiraf](https://github.com/tayronuk/itiraf-app) | Anonymous posts that disappear after 24 hours | React Native, Supabase |
-| [SpotiSort](https://github.com/tayronuk/spotisort) | Sorts Spotify playlists and saves the order | Next.js |
-| [Dijital Mağaza](https://github.com/tayronuk/dijital-magaza) | Digital product store with server-side payment checks | PHP, Stripe test mode |
-| [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app | C#, MySQL |
-| [Product Photo Cleaner](https://github.com/tayronuk/product-photo-cleaner) | Removes the background from a folder of photos | Python |
+| [BerberSaaS](https://github.com/tayronuk/BerberSaaS) | Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server) | C# |
+| [TURSA](https://github.com/tayronuk/TURSA) | Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL) | C# |
+| [spotisort](https://github.com/tayronuk/spotisort) | Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript) | TypeScript |
+| [dijital-magaza](https://github.com/tayronuk/dijital-magaza) | Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework) | PHP |
+| [itiraf-app](https://github.com/tayronuk/itiraf-app) | Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase) | TypeScript |
+| [price-drop-notifier](https://github.com/tayronuk/price-drop-notifier) | Watch product pages and get a Discord message when a price drops (Python, CSS selectors) | Python |
+| [product-photo-cleaner](https://github.com/tayronuk/product-photo-cleaner) | Remove the background from a whole folder of product photos and put them on white (Python, rembg) | Python |
+| [downloads-file-sorter](https://github.com/tayronuk/downloads-file-sorter) | Sort a messy Downloads folder into subfolders by file type, with preview and undo (Python, no dependencies) | Python |
+| [batch-image-watermark](https://github.com/tayronuk/batch-image-watermark) | Add a text watermark to every image in a folder, offline (Python, Pillow) | Python |
+| [password-generator-gui](https://github.com/tayronuk/password-generator-gui) | Offline password generator with a small desktop window (Python, Tkinter) | Python |
+<!-- /projects -->
 
 ## elsewhere
 

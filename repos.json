@@ -1,0 +1,102 @@
+[
+ {
+  "name": "BerberSaaS",
+  "html_url": "https://github.com/tayronuk/BerberSaaS",
+  "description": "Barbershop booking and appointment system with an admin panel and loyalty points (ASP.NET Core MVC, SQL Server)",
+  "language": "C#",
+  "stargazers_count": 0,
+  "size": 174,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "TURSA",
+  "html_url": "https://github.com/tayronuk/TURSA",
+  "description": "Go-kart track management desktop app: lap times, kart maintenance, driver rankings and reports (C#, WinForms, MySQL)",
+  "language": "C#",
+  "stargazers_count": 0,
+  "size": 353,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "spotisort",
+  "html_url": "https://github.com/tayronuk/spotisort",
+  "description": "Sort Spotify playlists by title, artist, release date or duration and save the new order (Next.js, TypeScript)",
+  "language": "TypeScript",
+  "stargazers_count": 0,
+  "size": 337,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "dijital-magaza",
+  "html_url": "https://github.com/tayronuk/dijital-magaza",
+  "description": "Digital product store with license keys, Stripe checkout and an admin panel (PHP, MySQL, no framework)",
+  "language": "PHP",
+  "stargazers_count": 0,
+  "size": 51,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "itiraf-app",
+  "html_url": "https://github.com/tayronuk/itiraf-app",
+  "description": "Anonymous confession app where posts disappear after 24 hours (React Native, Expo, Supabase)",
+  "language": "TypeScript",
+  "stargazers_count": 0,
+  "size": 789,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "price-drop-notifier",
+  "html_url": "https://github.com/tayronuk/price-drop-notifier",
+  "description": "Watch product pages and get a Discord message when a price drops (Python, CSS selectors)",
+  "language": "Python",
+  "stargazers_count": 0,
+  "size": 0,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "product-photo-cleaner",
+  "html_url": "https://github.com/tayronuk/product-photo-cleaner",
+  "description": "Remove the background from a whole folder of product photos and put them on white (Python, rembg)",
+  "language": "Python",
+  "stargazers_count": 0,
+  "size": 64,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "downloads-file-sorter",
+  "html_url": "https://github.com/tayronuk/downloads-file-sorter",
+  "description": "Sort a messy Downloads folder into subfolders by file type, with preview and undo (Python, no dependencies)",
+  "language": "Python",
+  "stargazers_count": 0,
+  "size": 8,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "batch-image-watermark",
+  "html_url": "https://github.com/tayronuk/batch-image-watermark",
+  "description": "Add a text watermark to every image in a folder, offline (Python, Pillow)",
+  "language": "Python",
+  "stargazers_count": 0,
+  "size": 11,
+  "fork": false,
+  "archived": false
+ },
+ {
+  "name": "password-generator-gui",
+  "html_url": "https://github.com/tayronuk/password-generator-gui",
+  "description": "Offline password generator with a small desktop window (Python, Tkinter)",
+  "language": "Python",
+  "stargazers_count": 0,
+  "size": 9,
+  "fork": false,
+  "archived": false
+ }
+]
